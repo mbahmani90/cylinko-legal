@@ -31,8 +31,8 @@
   <link rel="stylesheet" href="style.css" />
   <meta name="viewport" content="width=device-width,initial-scale=1">
 </head>
-<body><main><nav><a href="index.html">CyLinko</a><a href="terms-of-service.html">Terms of Service</a><a href="privacy-policy.html">Privacy Policy</a></nav>
-<h1>CyLinko — Privacy Policy</h1><p class="meta">Version 2 · Effective date: 21 October 2026</p>
+<body><main><nav><a href="index.html">CyLinko</a><a href="terms-of-service.html">Terms of Service</a><a href="privacy-policy.html">Privacy Policy</a><a href="delete-account.html">Delete account</a></nav>
+<h1>CyLinko — Privacy Policy</h1><p class="meta">Version 3 · Effective date: 18 November 2026</p>
 <p>This privacy policy applies to the <strong>CyLinko</strong> mobile app (Google Play package <code>com.cypressiot.cypressterminal</code>) and the CyLinko cloud service, published on Google Play by the developer <strong>Majid Bahmani</strong>.</p>
 <h2 id="1-who-we-are">1. Who we are</h2>
 <p>The CyLinko app and service are developed and operated by <strong>Majid Bahmani</strong> ("we", "us"), an individual developer based in <strong>Lisbon, Portugal</strong>, who is the data controller for the personal data described here.</p>
@@ -46,9 +46,9 @@
 <tr><td>Message metadata (timestamps, sizes, counts, source device); <strong>not</strong> the message payload content for billing purposes</td><td>Metering, billing, abuse prevention</td><td>Your devices, the app</td></tr>
 <tr><td>Purchase tokens and receipts from Google Play / App Store, CyCoin balance and transaction history</td><td>Credit purchases, prevent fraud, support</td><td>The store, our servers</td></tr>
 <tr><td>Sharing records (who you shared a device with, access requests, share codes)</td><td>Enforce device access</td><td>You</td></tr>
-<tr><td>Diagnostics: crash reports, app version, OS version, device model</td><td>Fix bugs</td><td>The app</td></tr>
+<tr><td>Usage statistics: screens you open and actions you take (for example sign-in, pairing a device, creating a channel), app instance id and advertising ID, app version, device model, approximate country</td><td>Understand which features are used and improve the app</td><td>The app, through Google Analytics for Firebase</td></tr>
 </tbody></table>
-<p>We do <strong>not</strong> collect your precise location, your contacts, or advertising identifiers. We do not show ads. We do <strong>not</strong> store your voice recordings or camera images on our servers.</p>
+<p>We do <strong>not</strong> collect your precise location or your contacts. The advertising ID is used only for usage statistics: we do not show ads, and we do not use it for advertising or to track you across other apps. You can reset or delete it in your phone's settings. We do <strong>not</strong> store your voice recordings or camera images on our servers.</p>
 <h2 id="3-permissions-the-app-asks-for-and-why">3. Permissions the app asks for and why</h2>
 <ul>
 <li><strong>Location</strong> (Android): required by the OS to scan for Bluetooth and Wi-Fi devices. We use it only to discover devices nearby; we do not record or transmit your location.</li>
@@ -72,6 +72,7 @@
 <ul>
 <li><strong>Amazon Web Services</strong> (Cognito, AppSync, DynamoDB, IoT Core, Lambda, S3) — authentication, data storage, device messaging. Data is stored in the AWS region <code>eu-north-1</code> (Stockholm, Sweden).</li>
 <li><strong>Google Sign-In</strong> — optional sign-in method.</li>
+<li><strong>Google Analytics for Firebase</strong> — the usage statistics in section 2, processed by Google on our behalf. They are not linked to your email address.</li>
 <li><strong>Google Play Billing / Apple In-App Purchase</strong> — payments. We never see your card details.</li>
 <li><strong>Google Gemini / OpenAI</strong> — only if <strong>you</strong> add your own API key. Your prompts, and the voice recordings and transcribed speech described in section 4, are sent directly to the provider you chose, under that provider's privacy policy. Your key is stored only on your device.</li>
 <li><strong>alphacephei.com</strong> — download of the on-device Vosk speech model (section 4).</li>
@@ -81,11 +82,12 @@
 <ul>
 <li>Account data: kept while your account is active and deleted within 30 days after you delete your account.</li>
 <li>Message metadata and billing records: kept for up to 7 years for billing, dispute and legal (tax) purposes.</li>
-<li>Diagnostics: 90 days.</li>
+<li>Usage statistics: deleted automatically after at most 14 months.</li>
 <li>Voice recordings: not kept by us (section 4).</li>
 </ul>
 <h2 id="7-deleting-your-account-and-data">7. Deleting your account and data</h2>
-<p>You can delete your account from <strong>Profile → Delete account</strong> in the app. This removes your account, devices, channels, templates and sharing records, and forfeits any remaining CyCoin. Billing records may be kept as described above where the law requires. You can also ask us to delete your account by emailing <strong>majidbahmaniapp@gmail.com</strong>.</p>
+<p>To delete your account, email <a href="mailto:majidbahmaniapp@gmail.com?subject=Delete%20my%20CyLinko%20account">majidbahmaniapp@gmail.com</a> from the address you sign in with, using the subject "Delete my CyLinko account". You don't need the app installed. We confirm the request and delete the account within 30 days. The steps are also on the <a href="delete-account.html">account deletion page</a>.</p>
+<p>Deleting your account removes your account, devices, channels, device definitions, templates, certificates, sharing records and uploaded files (such as your profile photo), and forfeits any remaining CyCoin. Billing records may be kept as described above where the law requires.</p>
 <h2 id="8-children">8. Children</h2>
 <p>CyLinko is not directed at children under 13, and we do not knowingly collect data from them. If you believe a child under 13 has created an account, contact us and we will delete it.</p>
 <h2 id="9-your-rights">9. Your rights</h2>
