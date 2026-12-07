@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>CyLinko — Edit your GUIs from an AI app</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body><main><nav><a href="index.html">CyLinko</a><a href="terms-of-service.html">Terms of Service</a><a href="privacy-policy.html">Privacy Policy</a><a href="ai-apps.html">AI apps</a></nav>
+<h1>Edit your CyLinko GUIs from an AI app</h1>
+<p>CyLinko works with AI apps that support the Model Context Protocol (MCP), such as Claude. Once connected, you can ask the AI app to change the screens (GUIs) you built for your devices: add a button, recolor a page, write the code behind a switch. Every change goes into a draft you see live in the CyLinko app; your real GUI changes only when you agree to save.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>A CyLinko account (sign up in the CyLinko app).</li>
+<li>At least one GUI: a device type, a GUI template, or a paired device's own copy.</li>
+<li>An AI app that supports remote MCP connectors.</li>
+</ul>
+<h2 id="connect">Connect</h2>
+<p><strong>From the Claude directory:</strong> open <em>Settings → Connectors</em>, find <strong>CyLinko</strong>, and click <em>Connect</em>.</p>
+<p><strong>As a custom connector:</strong> add a connector with this URL:</p>
+<pre><code>https://imfhxr637wus4lxaa2da7codlq0hjxja.lambda-url.eu-north-1.on.aws/mcp</code></pre>
+<p>Then sign in with your CyLinko account, and on the consent page check that the address shown is your AI app's, and click <em>Allow</em>.</p>
+<h2 id="things-to-ask">Things to ask</h2>
+<ul>
+<li>"List my CyLinko GUIs."</li>
+<li>"In my Lamp GUI, add a brightness slider under the power button and make it send the value to the lamp."</li>
+<li>"Make the Kitchen dashboard dark blue with rounded cards."</li>
+<li>"Add a voice command 'movie mode' that turns the lights to 20 percent."</li>
+<li>"What does the draft change? Save it."</li>
+</ul>
+<p>Keep the CyLinko app open on the GUI to watch the changes arrive.</p>
+<h2 id="drafts-saving-and-undo">Drafts, saving and undo</h2>
+<ul>
+<li>Each change goes to a draft of that GUI; up to 10 steps can be undone.</li>
+<li>The AI app asks you before it saves. You can also save or discard the draft in the CyLinko app.</li>
+<li>Drafts you don't save are removed 30 days after their last change.</li>
+<li>Before saving, the AI app tells you which code the draft changes. A GUI's code runs on your phone once saved and can send commands to your devices, so read it as you would your own.</li>
+</ul>
+<h2 id="what-the-ai-app-can-and-cant-do">What the AI app can and can't do</h2>
+<ul>
+<li>It can list, read and edit your GUIs, and save or discard their drafts.</li>
+<li>It can't send commands to devices, see your channels' messages, purchases, sharing or other account data, or change your password.</li>
+</ul>
+<h2 id="disconnect">Disconnect</h2>
+<p>Remove CyLinko from the AI app's connectors. Its access ends within 1 hour, and the connection is forgotten after 30 days unused. Deleting your CyLinko account ends all AI app access within a minute.</p>
+<h2 id="privacy-and-help">Privacy and help</h2>
+<ul>
+<li>Privacy policy: <a href="privacy-policy.html#12-connecting-ai-apps-to-cylinko">section 12 covers AI apps</a>.</li>
+<li>Help: <a href="mailto:majidbahmaniapp@gmail.com">majidbahmaniapp@gmail.com</a></li>
+</ul>
+</main></body>
+</html>

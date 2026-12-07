@@ -31,8 +31,8 @@
   <link rel="stylesheet" href="style.css" />
   <meta name="viewport" content="width=device-width,initial-scale=1">
 </head>
-<body><main><nav><a href="index.html">CyLinko</a><a href="terms-of-service.html">Terms of Service</a><a href="privacy-policy.html">Privacy Policy</a></nav>
-<h1>CyLinko — Privacy Policy</h1><p class="meta">Version 3 · Effective date: 18 November 2026</p>
+<body><main><nav><a href="index.html">CyLinko</a><a href="terms-of-service.html">Terms of Service</a><a href="privacy-policy.html">Privacy Policy</a><a href="ai-apps.html">AI apps</a></nav>
+<h1>CyLinko — Privacy Policy</h1><p class="meta">Version 4 · Effective date: 7 December 2026</p>
 <p>This privacy policy applies to the <strong>CyLinko</strong> mobile app (Google Play package <code>com.cypressiot.cypressterminal</code>) and the CyLinko cloud service, published on Google Play by the developer <strong>Majid Bahmani</strong>.</p>
 <h2 id="1-who-we-are">1. Who we are</h2>
 <p>The CyLinko app and service are developed and operated by <strong>Majid Bahmani</strong> ("we", "us"), an individual developer based in <strong>Lisbon, Portugal</strong>, who is the data controller for the personal data described here.</p>
@@ -47,6 +47,8 @@
 <tr><td>Purchase tokens and receipts from Google Play / App Store, CyCoin balance and transaction history</td><td>Credit purchases, prevent fraud, support</td><td>The store, our servers</td></tr>
 <tr><td>Sharing records (who you shared a device with, access requests, share codes)</td><td>Enforce device access</td><td>You</td></tr>
 <tr><td>Usage statistics: screens you open and actions you take (for example sign-in, pairing a device, creating a channel), app instance id and advertising ID, app version, device model, approximate country</td><td>Understand which features are used and improve the app</td><td>The app, through Google Analytics for Firebase</td></tr>
+<tr><td><strong>Only if you turn on "Help improve the AI designer"</strong> (off by default): your AI designer requests made from then on, the screen layout and code the AI saw and changed, the AI's steps, and how you reacted (for example undo, editing by hand, saving), labeled good or bad. Firmware code and anything that looks like a key or password are left out</td><td>Test and improve the AI designer</td><td>The app</td></tr>
+<tr><td><strong>Only if you connect an AI app to CyLinko</strong> (section 12): the AI app's name and sign-in return address, sign-in tokens issued to it (stored only in hashed form), and the GUI drafts it makes</td><td>Let the AI app you chose read and edit your GUIs</td><td>The AI app, our servers</td></tr>
 </tbody></table>
 <p>We do <strong>not</strong> collect your precise location or your contacts. The advertising ID is used only for usage statistics: we do not show ads, and we do not use it for advertising or to track you across other apps. You can reset or delete it in your phone's settings. We do <strong>not</strong> store your voice recordings or camera images on our servers.</p>
 <h2 id="3-permissions-the-app-asks-for-and-why">3. Permissions the app asks for and why</h2>
@@ -76,6 +78,7 @@
 <li><strong>Google Play Billing / Apple In-App Purchase</strong> — payments. We never see your card details.</li>
 <li><strong>Google Gemini / OpenAI</strong> — only if <strong>you</strong> add your own API key. Your prompts, and the voice recordings and transcribed speech described in section 4, are sent directly to the provider you chose, under that provider's privacy policy. Your key is stored only on your device.</li>
 <li><strong>alphacephei.com</strong> — download of the on-device Vosk speech model (section 4).</li>
+<li><strong>AI apps you connect</strong> (for example Claude or ChatGPT) — only if <strong>you</strong> connect one (section 12). They receive the GUI data their requests read, under their own privacy policy.</li>
 </ul>
 <p>We do not sell your data.</p>
 <h2 id="6-retention">6. Retention</h2>
@@ -84,6 +87,8 @@
 <li>Message metadata and billing records: kept for up to 7 years for billing, dispute and legal (tax) purposes.</li>
 <li>Usage statistics: deleted automatically after at most 14 months.</li>
 <li>Voice recordings: not kept by us (section 4).</li>
+<li>AI designer feedback (only if you turned it on): deleted automatically after 180 days, or when you delete your account. Turning the setting off stops further uploads; signing out turns it off and deletes the requests still waiting on your phone.</li>
+<li>AI app connections (section 12): access tokens expire after 1 hour, refresh tokens after 30 days without use, an AI app's registration 90 days after it was last used, and unsaved drafts 30 days after their last change.</li>
 </ul>
 <h2 id="7-deleting-your-account-and-data">7. Deleting your account and data</h2>
 <p>You can ask us to delete your CyLinko account and the data linked to it at any time. You don't need the app installed.</p>
@@ -98,6 +103,8 @@
 <li>Your account: email address, name, Google sign-in link and account user id.</li>
 <li>Your channels, devices, device definitions, GUI templates, certificates and device sharing records.</li>
 <li>Files you uploaded, such as your profile photo and channel icons.</li>
+<li>AI designer feedback you chose to share.</li>
+<li>AI app connections and their unsaved drafts (section 12). Connected AI apps lose access within a minute of the account's deletion.</li>
 <li>Your remaining CyCoin balance, which is forfeited and can't be refunded.</li>
 </ul>
 <p><strong>What we keep, and for how long</strong></p>
@@ -114,5 +121,24 @@
 <p>Data in transit is encrypted (TLS / mutual-TLS for devices). Access to our backend is authenticated per user. No system is perfectly secure; keep your credentials safe and tell us at <strong>majidbahmaniapp@gmail.com</strong> if you suspect a breach.</p>
 <h2 id="11-changes">11. Changes</h2>
 <p>We will notify you in the app of material changes and update the version and effective date at the top of this page.</p>
+<h2 id="12-connecting-ai-apps-to-cylinko">12. Connecting AI apps to CyLinko</h2>
+<p>You can connect an AI app that supports the Model Context Protocol (MCP), for example Claude or ChatGPT, to your CyLinko account. The AI app can then read and change the GUIs (screens) you designed for your devices, when you ask it to. How to connect: <a href="ai-apps.html">AI apps</a>.</p>
+<p><strong>How it works</strong></p>
+<ul>
+<li>You add CyLinko to the AI app, sign in to CyLinko and allow access on a consent page that names the AI app's address. Nothing is connected without that step.</li>
+<li>The AI app gets tokens from our server that allow only GUI editing. It never receives your CyLinko password or the tokens the CyLinko app itself uses, and it can't reach your devices, channels, purchases or other account data.</li>
+<li>Changes the AI app makes go into a <strong>draft</strong>. Your saved GUI changes only when you agree to save, in the AI app or in the CyLinko app.</li>
+<li>No tool sends commands to your devices. A GUI's code runs on your phone once the GUI is saved, as with GUIs you edit yourself.</li>
+</ul>
+<p><strong>What we receive and keep</strong></p>
+<ul>
+<li>The AI app's name and the address it returns to after sign-in.</li>
+<li>Its access and refresh tokens, stored only in hashed form, with your account user id.</li>
+<li>The drafts it makes, in your account's storage, until you save or discard them, or 30 days after their last change.</li>
+<li>The requests it sends (which GUI, which change). We don't receive your conversation with the AI app: what you write to it is handled by the AI app's provider under its own privacy policy, and so is the GUI data it reads.</li>
+<li>Server logs, without GUI contents or tokens, kept for 1 month.</li>
+</ul>
+<p><strong>Disconnecting</strong></p>
+<p>Remove CyLinko from the AI app's connectors or settings. The AI app's access token stops working within 1 hour; its refresh token, unused, expires after 30 days. Deleting your CyLinko account (section 7) ends every AI app's access within a minute. To have a connection ended right away, email <strong>majidbahmaniapp@gmail.com</strong>.</p>
 </main></body>
 </html>
