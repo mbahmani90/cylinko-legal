@@ -32,7 +32,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
 </head>
 <body><main><nav><a href="index.html">CyLinko</a><a href="terms-of-service.html">Terms of Service</a><a href="privacy-policy.html">Privacy Policy</a><a href="ai-apps.html">AI apps</a></nav>
-<h1>CyLinko — Privacy Policy</h1><p class="meta">Version 4 · Effective date: 7 December 2026</p>
+<h1>CyLinko — Privacy Policy</h1><p class="meta">Version 6 · Effective date: 25 December 2026</p>
 <p>This privacy policy applies to the <strong>CyLinko</strong> mobile app (Google Play package <code>com.cypressiot.cypressterminal</code>) and the CyLinko cloud service, published on Google Play by the developer <strong>Majid Bahmani</strong>.</p>
 <h2 id="1-who-we-are">1. Who we are</h2>
 <p>The CyLinko app and service are developed and operated by <strong>Majid Bahmani</strong> ("we", "us"), an individual developer based in <strong>Lisbon, Portugal</strong>, who is the data controller for the personal data described here.</p>
@@ -47,16 +47,17 @@
 <tr><td>Purchase tokens and receipts from Google Play / App Store, CyCoin balance and transaction history</td><td>Credit purchases, prevent fraud, support</td><td>The store, our servers</td></tr>
 <tr><td>Sharing records (who you shared a device with, access requests, share codes)</td><td>Enforce device access</td><td>You</td></tr>
 <tr><td>Usage statistics: screens you open and actions you take (for example sign-in, pairing a device, creating a channel), app instance id and advertising ID, app version, device model, approximate country</td><td>Understand which features are used and improve the app</td><td>The app, through Google Analytics for Firebase</td></tr>
-<tr><td><strong>Only if you turn on "Help improve the AI designer"</strong> (off by default): your AI designer requests made from then on, the screen layout and code the AI saw and changed, the AI's steps, and how you reacted (for example undo, editing by hand, saving), labeled good or bad. Firmware code and anything that looks like a key or password are left out</td><td>Test and improve the AI designer</td><td>The app</td></tr>
+<tr><td><strong>Only if you turn on "Help improve the AI designer"</strong> (off by default): your AI designer requests made from then on, the screen layout and code the AI saw and changed, the AI's steps, how you reacted (for example undo, editing by hand, saving, thumbs up or down), its label (good, bad or unknown), and its usage (tokens, estimated cost, model, duration). Usage numbers only, under a pseudonym, are also shown in our monitoring tool (Langfuse, section 5). Firmware code and anything that looks like a key or password are left out</td><td>Test and improve the AI designer</td><td>The app</td></tr>
 <tr><td><strong>Only if you connect an AI app to CyLinko</strong> (section 12): the AI app's name and sign-in return address, sign-in tokens issued to it (stored only in hashed form), and the GUI drafts it makes</td><td>Let the AI app you chose read and edit your GUIs</td><td>The AI app, our servers</td></tr>
-</tbody></table>
+</tbody>
+</table>
 <p>We do <strong>not</strong> collect your precise location or your contacts. The advertising ID is used only for usage statistics: we do not show ads, and we do not use it for advertising or to track you across other apps. You can reset or delete it in your phone's settings. We do <strong>not</strong> store your voice recordings or camera images on our servers.</p>
 <h2 id="3-permissions-the-app-asks-for-and-why">3. Permissions the app asks for and why</h2>
 <ul>
-<li><strong>Location</strong> (Android): required by the OS to scan for Bluetooth and Wi-Fi devices. We use it only to discover devices nearby; we do not record or transmit your location.</li>
+<li><strong>Location</strong> (Android): required by the OS to scan for Bluetooth and Wi-Fi devices. A map in a GUI also uses it, if you allow it, to show where you are: when you tap the my-location button, or when a map with no position of its own opens. Your position is given to Google's map component on your phone (section 5), not to the GUI's code, and we do not record it or send it to our servers.</li>
 <li><strong>Bluetooth</strong>: to discover and pair devices over BLE.</li>
 <li><strong>Wi-Fi / local network / multicast</strong>: to find and talk to devices on your local network.</li>
-<li><strong>Microphone</strong>: only after you tap the microphone button in the AI designer chat, to turn your speech into text. See section 4 for how audio is handled.</li>
+<li><strong>Microphone</strong>: only after you turn it on: with a microphone button, to turn your speech into text or voice commands, or by starting a spoken conversation with the assistant. See section 4 for how audio is handled.</li>
 <li><strong>Storage / files</strong>: to import or export files you choose.</li>
 <li><strong>Camera</strong> (if enabled): to scan QR codes for pairing or sharing, and to show camera elements you add to a device screen. Camera images are processed on your device and are not sent to us.</li>
 </ul>
@@ -68,7 +69,10 @@
 <li><strong>Gemini only</strong>: you tap to start and tap to stop recording; the recording is sent to <strong>Google Gemini</strong> for transcription.</li>
 <li><strong>Vosk only</strong>: speech is recognized on your device only; no audio leaves your device.</li>
 <li><strong>OS SR</strong>: your phone's own speech recognizer (usually provided by Google) handles the audio, on your device when the phone supports it, otherwise under that provider's privacy policy. The app receives text only.</li>
+<li><strong>Gemini Live</strong>: while the microphone is on, its audio is streamed to <strong>Google Gemini</strong>, which turns it into text.</li>
 </ul>
+<p><strong>Voice commands</strong> on the channel, device list and device screens are recognized on your device by Vosk; no audio leaves your device.</p>
+<p><strong>Talking to the assistant.</strong> When you start a spoken conversation with the assistant, the microphone's audio is streamed to <strong>Google Gemini</strong> until you end the conversation or leave the app. It goes on while you open other screens of the app. Gemini also receives what the assistant needs to help you, such as the names of your channels and devices, and sends back the spoken answer.</p>
 <p>Audio sent to Google Gemini goes directly from your device to Google using the Gemini API key you entered, and is processed under Google's terms and privacy policy. We do not receive, store or keep copies of your recordings. The on-device Vosk speech model is downloaded once from alphacephei.com, the Vosk project's website; no personal data is sent with that download.</p>
 <h2 id="5-third-parties-we-use">5. Third parties we use</h2>
 <ul>
@@ -76,8 +80,12 @@
 <li><strong>Google Sign-In</strong> — optional sign-in method.</li>
 <li><strong>Google Analytics for Firebase</strong> — the usage statistics in section 2, processed by Google on our behalf. They are not linked to your email address.</li>
 <li><strong>Google Play Billing / Apple In-App Purchase</strong> — payments. We never see your card details.</li>
-<li><strong>Google Gemini / OpenAI</strong> — only if <strong>you</strong> add your own API key. Your prompts, and the voice recordings and transcribed speech described in section 4, are sent directly to the provider you chose, under that provider's privacy policy. Your key is stored only on your device.</li>
+<li><strong>Google Gemini / OpenAI</strong> — only if <strong>you</strong> add your own API key. Your prompts, the channels, devices, screens, code and firmware the AI works on for you, and the voice audio and transcribed speech described in section 4, are sent directly to the provider you chose, under that provider's privacy policy. Your key is stored only on your device.</li>
+<li><strong>GitHub</strong> — only if <strong>you</strong> add a GitHub access token. The app uses it to read, push and release firmware in the repositories you set, under GitHub's privacy policy. The token is stored on your device. If you also store one for AI chats (section 12), our server keeps it encrypted until you remove it or delete your account.</li>
+<li><strong>Google Maps</strong> (Android; Google LLC) — draws the map, only while a screen with a map is open, including in the GUI designer. Google receives your IP address, device and app information, and which map area is shown, which can be close to where your device is. Marker names, positions and tracks, and your own position if you allowed it, are handed to Google's map component on your phone to draw them. Google Maps may keep map areas on your phone, which signing out does not remove; clearing the app's data does. What it sends is covered by Google's privacy policy (policies.google.com/privacy).</li>
+<li><strong>OpenFreeMap</strong> (iPhone; tiles.openfreemap.org, delivered through Cloudflare) — map data and fonts, only while a screen with a map is open, including in the GUI designer. It receives your IP address and which map area is shown, which can be close to where your device is. Marker names and other device data are not sent to it. Map areas you viewed are kept on your phone and removed when you sign out.</li>
 <li><strong>alphacephei.com</strong> — download of the on-device Vosk speech model (section 4).</li>
+<li><strong>Langfuse</strong> (EU cloud, hosted in the EU) — monitoring of the AI designer, only if you turned on "Help improve the AI designer". Our servers send it usage numbers and fixed values for each request (tokens, estimated cost, model, prompt version, platform, number of steps, duration, outcome, the names of the tools the AI used, the kinds of reactions such as undo or save, the label and your thumbs up or down) under a pseudonym that doesn't reveal who you are. Your requests, screens, code and the AI's answers are not sent to it. It processes the data on our behalf.</li>
 <li><strong>AI apps you connect</strong> (for example Claude or ChatGPT) — only if <strong>you</strong> connect one (section 12). They receive the GUI data their requests read, under their own privacy policy.</li>
 </ul>
 <p>We do not sell your data.</p>
@@ -87,7 +95,7 @@
 <li>Message metadata and billing records: kept for up to 7 years for billing, dispute and legal (tax) purposes.</li>
 <li>Usage statistics: deleted automatically after at most 14 months.</li>
 <li>Voice recordings: not kept by us (section 4).</li>
-<li>AI designer feedback (only if you turned it on): deleted automatically after 180 days, or when you delete your account. Turning the setting off stops further uploads; signing out turns it off and deletes the requests still waiting on your phone.</li>
+<li>AI designer feedback (only if you turned it on): deleted automatically after 180 days (1 year for requests you rated with thumbs up or down), or when you delete your account; the monitoring copy in Langfuse is deleted after at most 180 days and when you delete your account. Turning the setting off stops further uploads; signing out turns it off and deletes the requests still waiting on your phone.</li>
 <li>AI app connections (section 12): access tokens expire after 1 hour, refresh tokens after 30 days without use, an AI app's registration 90 days after it was last used, and unsaved drafts 30 days after their last change.</li>
 </ul>
 <h2 id="7-deleting-your-account-and-data">7. Deleting your account and data</h2>
@@ -103,8 +111,8 @@
 <li>Your account: email address, name, Google sign-in link and account user id.</li>
 <li>Your channels, devices, device definitions, GUI templates, certificates and device sharing records.</li>
 <li>Files you uploaded, such as your profile photo and channel icons.</li>
-<li>AI designer feedback you chose to share.</li>
-<li>AI app connections and their unsaved drafts (section 12). Connected AI apps lose access within a minute of the account's deletion.</li>
+<li>AI designer feedback you chose to share, including its usage numbers in our monitoring tool (Langfuse).</li>
+<li>AI app connections and their unsaved drafts (section 12), and the GitHub token you stored for AI chats. Connected AI apps lose access within a minute of the account's deletion.</li>
 <li>Your remaining CyCoin balance, which is forfeited and can't be refunded.</li>
 </ul>
 <p><strong>What we keep, and for how long</strong></p>
@@ -122,12 +130,13 @@
 <h2 id="11-changes">11. Changes</h2>
 <p>We will notify you in the app of material changes and update the version and effective date at the top of this page.</p>
 <h2 id="12-connecting-ai-apps-to-cylinko">12. Connecting AI apps to CyLinko</h2>
-<p>You can connect an AI app that supports the Model Context Protocol (MCP), for example Claude or ChatGPT, to your CyLinko account. The AI app can then read and change the GUIs (screens) you designed for your devices, when you ask it to. How to connect: <a href="ai-apps.html">AI apps</a>.</p>
+<p>You can connect an AI app that supports the Model Context Protocol (MCP), for example Claude or ChatGPT, to your CyLinko account. The AI app can then, when you ask it to, read and change the GUIs (screens), channels and device types you created, their claim certificates and, if you stored a GitHub token for AI chats, their firmware on GitHub. How to connect: <a href="ai-apps.html">AI apps</a>.</p>
 <p><strong>How it works</strong></p>
 <ul>
 <li>You add CyLinko to the AI app, sign in to CyLinko and allow access on a consent page that names the AI app's address. Nothing is connected without that step.</li>
-<li>The AI app gets tokens from our server that allow only GUI editing. It never receives your CyLinko password or the tokens the CyLinko app itself uses, and it can't reach your devices, channels, purchases or other account data.</li>
-<li>Changes the AI app makes go into a <strong>draft</strong>. Your saved GUI changes only when you agree to save, in the AI app or in the CyLinko app.</li>
+<li>The AI app gets tokens from our server that allow only this work. It never receives your CyLinko password, your GitHub token, a certificate's private key or the tokens the CyLinko app itself uses, and it can't reach your devices, their messages, your purchases or other account data.</li>
+<li>Changes to GUIs, and new or changed channels and device types, go into a <strong>draft</strong> first and are saved only when you agree. Changes to a device type's links or repository, its claim certificates and its files on GitHub are made at once.</li>
+<li>Our server uses your GitHub token only for the repository you set for the device type. Firmware reaches devices only after you approve it in the CyLinko app.</li>
 <li>No tool sends commands to your devices. A GUI's code runs on your phone once the GUI is saved, as with GUIs you edit yourself.</li>
 </ul>
 <p><strong>What we receive and keep</strong></p>
@@ -135,7 +144,7 @@
 <li>The AI app's name and the address it returns to after sign-in.</li>
 <li>Its access and refresh tokens, stored only in hashed form, with your account user id.</li>
 <li>The drafts it makes, in your account's storage, until you save or discard them, or 30 days after their last change.</li>
-<li>The requests it sends (which GUI, which change). We don't receive your conversation with the AI app: what you write to it is handled by the AI app's provider under its own privacy policy, and so is the GUI data it reads.</li>
+<li>The requests it sends (what to read or change). We don't receive your conversation with the AI app: what you write to it is handled by the AI app's provider under its own privacy policy, and so is the data it reads from CyLinko.</li>
 <li>Server logs, without GUI contents or tokens, kept for 1 month.</li>
 </ul>
 <p><strong>Disconnecting</strong></p>
